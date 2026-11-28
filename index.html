@@ -7,12 +7,12 @@
   <meta name="description" content="The world's first melatonin gummy with a muscle relaxant, designed to help you fall asleep within 1 hour. Just 1 gummy, 30–60 minutes before bed.">
   <meta property="og:title" content="GummyZZZ — The New Generation of Sleep Gummies">
   <meta property="og:description" content="Melatonin plus a dedicated muscle relaxant. Designed to help you fall asleep within 1 hour.">
-  <meta property="og:image" content="img/hero.webp">
+  <meta property="og:image" content="img/pack.webp">
   <meta name="theme-color" content="#0F1433">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230F1433'/%3E%3Ctext x='14' y='46' font-family='Arial' font-weight='800' font-size='34' fill='%23F3B94D'%3Ez%3C/text%3E%3Ctext x='36' y='30' font-family='Arial' font-weight='800' font-size='20' fill='%23F3B94D'%3Ez%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,400..700,100&family=Nunito:wght@600;800;900&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,400..700,100&family=Nunito:wght@600;800;900&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
@@ -32,60 +32,94 @@
       <a href="#reviews">Reviews</a>
       <a href="#faq">FAQ</a>
     </nav>
-    <a class="btn btn--sm" href="#buy">Shop GummyZZZ</a>
+    <div class="nav__actions">
+      <button class="zbtn" type="button" data-zzz aria-label="Zzz mode: put the whole page to sleep">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 3.5a8.5 8.5 0 1 0 5 15.4A7 7 0 0 1 15.5 3.5z" fill="currentColor"/></svg>
+        <span>Zzz mode</span>
+      </button>
+      <a class="cart" href="#buy" aria-label="Cart, 0 items">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8L5 8zm3.5 0V7a3.5 3.5 0 0 1 7 0v1" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+        <span class="cart__n">0</span>
+      </a>
+    </div>
   </div>
 </header>
 
 <main id="main">
 
-<!-- 01 · ABOVE THE FOLD -->
-<section class="hero" id="top">
-  <div class="wrap hero__grid">
-    <div class="hero__copy" data-sleepy>
-      <p class="eyebrow">The new generation of sleep gummies</p>
-      <h1>The World's First Melatonin Gummy With a Muscle Relaxant, Designed to Help You Fall Asleep Within 1&nbsp;Hour.</h1>
-      <p class="lead">Over 5 years in the making, we've finally perfected a dual-action formula designed to relax your body, help you switch off and make falling asleep easier. All in one gummy.</p>
-      <ul class="ticks">
+<!-- 01 · ABOVE THE FOLD — product detail -->
+<section class="pdp" id="top">
+  <div class="wrap pdp__grid">
+    <div class="gallery">
+      <div class="gallery__main">
+        <img id="gallery-main" src="img/pack.webp" width="1200" height="1500" alt="GummyZZZ dual-action sleep gummies bottle with crescent-moon gummies" fetchpriority="high">
+      </div>
+      <div class="gallery__thumbs" role="group" aria-label="Product photos">
+        <button type="button" class="thumb is-on" aria-pressed="true" data-src="img/pack.webp" data-alt="GummyZZZ dual-action sleep gummies bottle with crescent-moon gummies"><img src="img/pack.webp" alt="" width="120" height="150"></button>
+        <button type="button" class="thumb" aria-pressed="false" data-src="img/pack-back.webp" data-alt="Back of the GummyZZZ bottle"><img src="img/pack-back.webp" alt="" width="120" height="150" loading="lazy"></button>
+        <button type="button" class="thumb" aria-pressed="false" data-src="img/open.webp" data-alt="Open GummyZZZ bottle full of crescent gummies, from above"><img src="img/open.webp" alt="" width="120" height="150" loading="lazy"></button>
+        <button type="button" class="thumb" aria-pressed="false" data-src="img/pile.webp" data-alt="A pile of sugar-coated crescent-moon gummies"><img src="img/pile.webp" alt="" width="120" height="150" loading="lazy"></button>
+      </div>
+    </div>
+
+    <div class="pdp__info">
+      <div data-sleepy>
+        <p class="eyebrow">The new generation of sleep gummies</p>
+        <h1>The World's First Melatonin Gummy With a Muscle Relaxant, Designed to Help You Fall Asleep Within 1&nbsp;Hour.</h1>
+      </div>
+      <a class="rating" href="#reviews"><span class="stars" aria-hidden="true">★★★★★</span> <span class="ph">[Verified customer rating]</span></a>
+      <p class="pdp__lead" data-sleepy>Over 5 years in the making, we've finally perfected a dual-action formula designed to relax your body, help you switch off and make falling asleep easier. All in one gummy.</p>
+      <ul class="ticks" data-sleepy>
         <li>Fall asleep within 60–75 minutes</li>
         <li>Dual-action melatonin and muscle relaxant formula</li>
         <li>Non-habit-forming formula</li>
         <li>Just 1 gummy, 30–60 minutes before bed</li>
       </ul>
-      <div class="hero__cta">
-        <a class="btn btn--lg" href="#buy">I Want To Sleep</a>
+
+      <form class="buy" id="buy" aria-label="Choose your GummyZZZ bundle" onsubmit="return false">
+        <fieldset>
+          <legend class="buy__title">Choose your supply</legend>
+          <label class="opt"><input type="radio" name="bundle" value="1"><span class="opt__body"><b>1 bottle</b><small><span class="ph">[X]</span> gummies</small></span><span class="opt__price ph">[Price]</span></label>
+          <label class="opt"><input type="radio" name="bundle" value="3" checked><span class="opt__body"><b>3 bottles</b><small class="ph">[Bundle savings]</small></span><span class="opt__price ph">[Price]</span><span class="opt__flag">Most popular</span></label>
+          <label class="opt"><input type="radio" name="bundle" value="sub"><span class="opt__body"><b>Subscribe &amp; save</b><small class="ph">[Subscription terms]</small></span><span class="opt__price ph">[Price]</span></label>
+        </fieldset>
+        <button class="btn btn--lg btn--full" type="submit" id="main-cta">I Want To Sleep</button>
+        <ul class="trust">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="7" cy="17.5" r="1.8" fill="currentColor"/><circle cx="17" cy="17.5" r="1.8" fill="currentColor"/></svg><span class="ph">[Delivery promise]</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span class="ph">[Money-back guarantee]</span></li>
+        </ul>
+      </form>
+
+      <div class="acc">
+        <details><summary>How to take it</summary><p><span class="ph">[Insert approved serving instructions.]</span></p></details>
+        <details><summary>What's inside</summary><p>Melatonin and <span class="ph">[Muscle-relaxation ingredient]</span>. <button class="link" type="button" data-open="facts">See supplement facts</button></p></details>
+        <details><summary>Delivery &amp; returns</summary><p><span class="ph">[Insert delivery details.]</span> <span class="ph">[Insert money-back guarantee and applicable conditions.]</span></p></details>
       </div>
-      <ul class="trust">
-        <li><span class="stars" aria-hidden="true">★★★★★</span> <span class="ph">[Verified customer rating]</span></li>
-        <li><span class="ph">[Delivery promise]</span></li>
-        <li><span class="ph">[Money-back guarantee]</span></li>
-      </ul>
-    </div>
-    <div class="hero__media">
-      <img src="img/hero.webp" width="1200" height="1500" alt="A navy bottle of GummyZZZ dual-action sleep gummies beside five sugar-coated crescent-moon gummies" fetchpriority="high">
     </div>
   </div>
 </section>
 
 <!-- 02 · SOCIAL PROOF SNAPSHOT -->
-<section class="sec" id="proof">
-  <div class="wrap">
-    <div class="sec__head" data-sleepy>
+<section class="sec sec--surface" id="proof">
+  <div class="wrap proof">
+    <div class="proof__head" data-sleepy>
       <h2>Less time trying to sleep. <span class="soft">More time actually sleeping.</span></h2>
+      <p class="proof__rating"><span class="stars" aria-hidden="true">★★★★★</span> <span class="ph">[Verified rating and review count]</span></p>
     </div>
     <!-- Replace with verified customer testimonials: time to fall asleep, physical relaxation, experience vs. other sleep products. -->
     <div class="quotes">
       <figure class="quote" data-sleepy>
-        <span class="quote__tag">Time to fall asleep</span>
+        <span class="tag">Time to fall asleep</span>
         <blockquote>“[Verified testimonial about how long it now takes to fall asleep.]”</blockquote>
         <figcaption><span class="ph">[Customer name]</span> · Verified buyer</figcaption>
       </figure>
       <figure class="quote" data-sleepy>
-        <span class="quote__tag">Physical relaxation</span>
+        <span class="tag">Physical relaxation</span>
         <blockquote>“[Verified testimonial about the body feeling relaxed and settled at bedtime.]”</blockquote>
         <figcaption><span class="ph">[Customer name]</span> · Verified buyer</figcaption>
       </figure>
       <figure class="quote" data-sleepy>
-        <span class="quote__tag">Vs. other sleep products</span>
+        <span class="tag">Vs. other sleep products</span>
         <blockquote>“[Verified testimonial comparing GummyZZZ with melatonin-only gummies they tried before.]”</blockquote>
         <figcaption><span class="ph">[Customer name]</span> · Verified buyer</figcaption>
       </figure>
@@ -93,51 +127,99 @@
   </div>
 </section>
 
-<!-- 03 · PROBLEM → SOLUTION -->
-<section class="sec sec--night" id="problem">
-  <div class="wrap split">
-    <div class="split__media">
-      <img src="img/awake.webp" width="1600" height="905" alt="A woman lying awake in bed at 2:47am, staring at the ceiling" loading="lazy">
+<!-- 03 · PROBLEM -->
+<section class="sec sec--night problem" id="problem">
+  <div class="wrap">
+    <div class="problem__top">
+      <h2 data-sleepy>You're exhausted. You've been waiting all day to get into bed. <span class="soft">So why can't you fall asleep?</span></h2>
+      <div class="tried">
+        <p class="tried__lead" data-sleepy>You've tried everything.</p>
+        <ul class="tried__list" aria-label="Things you've already tried">
+          <li>Melatonin gummies</li><li>Magnesium glycinate</li><li>Ashwagandha</li><li>Chamomile tea</li><li>Cutting out caffeine</li><li>Phone away an hour before bed</li><li>Breathing exercises</li><li>Meditation</li><li>White noise</li>
+        </ul>
+      </div>
     </div>
-    <div class="split__copy" data-sleepy>
-      <h2>You're exhausted. You've been waiting all day to get into bed. <span class="soft">So why can't you fall asleep?</span></h2>
-      <p>You've tried everything. Melatonin gummies, magnesium glycinate, ashwagandha, chamomile tea, cutting out caffeine, putting your phone away an hour before bed, breathing exercises, meditation and even listening to white noise.</p>
+
+    <div class="nightlog">
+      <div class="nightlog__photo">
+        <img src="img/awake.webp" width="1600" height="905" alt="A woman lying awake in bed at 2:47am, staring at the ceiling" loading="lazy">
+      </div>
+      <ol class="nightlog__card" aria-label="A typical night">
+        <li><time>11:04 pm</time><span>Lights out. Exhausted.</span></li>
+        <li><time>12:20 am</time><span>Tossing and turning.</span></li>
+        <li><time>1:15 am</time><span>Flip the pillow. Change positions. Again.</span></li>
+        <li class="is-now"><time>2:47 am</time><span>Check how many hours are left before the alarm.</span></li>
+        <li><time>7:00 am</time><span>Alarm. Irritable, unable to focus.</span></li>
+      </ol>
+    </div>
+
+    <div class="problem__cols" data-sleepy>
       <p>Yet somehow, you still find yourself tossing and turning, constantly changing positions, flipping your pillow and checking how many hours you have left before your alarm goes off.</p>
       <p>And when you finally wake up, you feel exhausted, irritable and unable to focus. You spend the entire day looking forward to getting back into bed, only to repeat the same frustrating cycle all over again.</p>
     </div>
   </div>
+</section>
 
-  <div class="wrap pivot" data-sleepy>
-    <p class="pivot__q">But what if the sleep supplements you've been taking are only addressing half the problem?</p>
-    <p class="pivot__big">Falling asleep isn't just mental. <em>It's physical, too.</em></p>
-    <div class="pivot__cols">
-      <p>Most conventional sleep gummies rely on melatonin, a hormone that chemically signals to your brain that it's time to sleep. But feeling sleepy doesn't necessarily mean your body is relaxed and ready to fall asleep.</p>
-      <p>Your muscles can still be tense, your body can still feel restless, and you can still struggle to get comfortable, no matter how tired you are.</p>
+<!-- 03b · THE TURN -->
+<section class="sec turn" id="turn">
+  <div class="wrap">
+    <p class="turn__q" data-sleepy>But what if the sleep supplements you've been taking are only addressing half the problem?</p>
+    <p class="turn__big" data-highlight>Falling asleep isn't just mental. <em>It's physical, too.</em></p>
+
+    <div class="halves">
+      <article class="half">
+        <div class="half__top">
+          <svg class="half__ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M30 7a17 17 0 1 0 11 28A14 14 0 0 1 30 7z" fill="currentColor"/></svg>
+          <div><p class="half__k">The mental half</p><h3>Your brain gets the signal</h3></div>
+          <span class="state state--ok">Covered by melatonin</span>
+        </div>
+        <p data-sleepy>Most conventional sleep gummies rely on melatonin, a hormone that chemically signals to your brain that it's time to sleep. But feeling sleepy doesn't necessarily mean your body is relaxed and ready to fall asleep.</p>
+      </article>
+      <span class="halves__plus" aria-hidden="true">+</span>
+      <article class="half half--miss">
+        <div class="half__top">
+          <svg class="half__ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 30c6-8 12-8 18 0s12 8 18 0M6 18c6-8 12-8 18 0s12 8 18 0" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/></svg>
+          <div><p class="half__k">The physical half</p><h3>Your body is still wound up</h3></div>
+          <span class="state state--miss">Left out by most gummies</span>
+        </div>
+        <p data-sleepy>Your muscles can still be tense, your body can still feel restless, and you can still struggle to get comfortable, no matter how tired you are.</p>
+      </article>
     </div>
   </div>
 </section>
 
-<section class="sec" id="solution">
-  <div class="wrap split split--rev">
-    <div class="split__copy" data-sleepy>
-      <h2>That's exactly why we created GummyZZZ.</h2>
-      <p>After over five years of development, we've combined melatonin with a dedicated muscle relaxant to address both the chemical and physical aspects of falling asleep.</p>
-      <p>While melatonin signals to your brain that it's time to sleep, our muscle-relaxation complex is designed to release physical tension and help your body unwind.</p>
-      <p>With GummyZZZ, you get the best of both worlds. Two complementary mechanisms, working together to help you fall asleep within one hour. All in a single gummy.</p>
-      <p class="strong">No more complicated supplement routines. No more spending hours trying to get comfortable. Just a better way to fall asleep.</p>
-      <a class="btn" href="#buy">Get My GummyZZZ</a>
-    </div>
-    <div class="split__media">
+<!-- 03c · SOLUTION -->
+<section class="sec sec--surface solution" id="solution">
+  <div class="wrap solution__grid">
+    <div class="solution__photo">
       <img src="img/asleep.webp" width="1600" height="905" alt="A man sound asleep and relaxed under a cream duvet" loading="lazy">
+    </div>
+    <div class="solution__copy">
+      <h2 data-sleepy>That's exactly why we created GummyZZZ.</h2>
+      <div class="formula" aria-label="Melatonin plus muscle relaxant equals one gummy">
+        <span class="formula__item"><b>Melatonin</b><small>tells your brain</small></span>
+        <span class="formula__op" aria-hidden="true">+</span>
+        <span class="formula__item"><b>Muscle relaxant</b><small>unwinds your body</small></span>
+        <span class="formula__op" aria-hidden="true">=</span>
+        <span class="formula__item formula__item--one"><img src="img/gummy-cut.webp" width="160" height="160" alt=""><b>1 gummy</b></span>
+      </div>
+      <div data-sleepy>
+        <p>After over five years of development, we've combined melatonin with a dedicated muscle relaxant to address both the chemical and physical aspects of falling asleep.</p>
+        <p>While melatonin signals to your brain that it's time to sleep, our muscle-relaxation complex is designed to release physical tension and help your body unwind.</p>
+        <p>With GummyZZZ, you get the best of both worlds. Two complementary mechanisms, working together to help you fall asleep within one hour. All in a single gummy.</p>
+        <p class="strong">No more complicated supplement routines. No more spending hours trying to get comfortable. Just a better way to fall asleep.</p>
+      </div>
+      <a class="btn" href="#buy">Get My GummyZZZ</a>
     </div>
   </div>
 </section>
 
 <!-- 04 · KEY BENEFITS -->
-<section class="sec sec--surface" id="benefits">
+<section class="sec" id="benefits">
   <div class="wrap">
-    <div class="sec__head" data-sleepy>
+    <div class="sec__head sec__head--row" data-sleepy>
       <h2>Everything that's keeping you awake. <span class="soft">Addressed in one gummy.</span></h2>
+      <a class="btn" href="#buy">Upgrade My Sleep</a>
     </div>
     <div class="benefits">
       <article class="benefit" data-sleepy>
@@ -165,34 +247,21 @@
         <p class="benefit__fix">Instead of taking multiple products to address different aspects of winding down, we've brought two complementary approaches together in one convenient gummy.</p>
       </article>
     </div>
-    <div class="center"><a class="btn" href="#buy">Upgrade My Sleep</a></div>
   </div>
 </section>
 
 <!-- 05 · HOW IT WORKS -->
 <section class="sec sec--night" id="how">
   <div class="wrap split">
-    <div class="split__media split__media--tall">
+    <div class="split__media">
       <img src="img/hand.webp" width="1200" height="1500" alt="A hand holding a crescent-moon GummyZZZ gummy above a cream duvet at bedtime" loading="lazy">
     </div>
     <div class="split__copy" data-sleepy>
       <h2>Two powerful approaches. <span class="soft">One simple gummy.</span></h2>
       <ol class="steps">
-        <li>
-          <span class="steps__n">01</span>
-          <div><h3>Signal to your body that it's time to sleep.</h3>
-          <p>Melatonin supports your natural sleep-wake cycle, helping your body prepare for bedtime.</p></div>
-        </li>
-        <li>
-          <span class="steps__n">02</span>
-          <div><h3>Help your body physically relax.</h3>
-          <p>Our dedicated relaxation ingredient supports the physical wind-down process, complementing the effects of melatonin.</p></div>
-        </li>
-        <li>
-          <span class="steps__n">03</span>
-          <div><h3>Settle into sleep.</h3>
-          <p>Together, these two approaches are designed to make falling asleep easier.</p></div>
-        </li>
+        <li><span class="steps__n">01</span><div><h3>Signal to your body that it's time to sleep.</h3><p>Melatonin supports your natural sleep-wake cycle, helping your body prepare for bedtime.</p></div></li>
+        <li><span class="steps__n">02</span><div><h3>Help your body physically relax.</h3><p>Our dedicated relaxation ingredient supports the physical wind-down process, complementing the effects of melatonin.</p></div></li>
+        <li><span class="steps__n">03</span><div><h3>Settle into sleep.</h3><p>Together, these two approaches are designed to make falling asleep easier.</p></div></li>
       </ol>
       <p class="note">Take the recommended serving before bed, as directed on the label.</p>
       <p class="strong">No complicated routines. No handfuls of different supplements. Just one gummy.</p>
@@ -279,17 +348,17 @@
 
 <!-- 08 · RESULTS -->
 <section class="sec sec--night" id="results">
-  <div class="wrap">
-    <div class="sec__head" data-sleepy>
+  <div class="wrap results">
+    <div class="results__head" data-sleepy>
       <h2>We spent 5 years developing it. <span class="soft">Here's what the results say.</span></h2>
-      <p class="lead">We know you've probably heard big promises from sleep brands before. That's why we believe the results should do the talking.</p>
+      <p>We know you've probably heard big promises from sleep brands before. That's why we believe the results should do the talking.</p>
+      <p class="method"><span class="ph">[Verified product-specific testing results and methodology.]</span></p>
     </div>
     <div class="stats">
       <div class="stat" data-sleepy><p class="stat__n"><span class="ph ph--big">[X]%</span></p><p>Reported falling asleep more easily.</p></div>
       <div class="stat" data-sleepy><p class="stat__n"><span class="ph ph--big">[X]%</span></p><p>Reported feeling physically more relaxed before bed.</p></div>
       <div class="stat" data-sleepy><p class="stat__n"><span class="ph ph--big">[X]%</span></p><p>Preferred our dual-action formula to their previous sleep supplement.</p></div>
     </div>
-    <p class="method"><span class="ph">[Verified product-specific testing results and methodology.]</span></p>
   </div>
 </section>
 
@@ -302,21 +371,10 @@
     </div>
     <!-- Swap each poster for an authentic customer <video>. -->
     <div class="ugc">
-      <button class="ugc__card" type="button" aria-label="Play customer video 1">
-        <img src="img/ugc1.webp" width="720" height="1273" alt="" loading="lazy">
-        <span class="ugc__play" aria-hidden="true"></span>
-        <span class="ugc__label">“Why I switched”</span>
-      </button>
-      <button class="ugc__card" type="button" aria-label="Play customer video 2">
-        <img src="img/ugc2.webp" width="720" height="1273" alt="" loading="lazy">
-        <span class="ugc__play" aria-hidden="true"></span>
-        <span class="ugc__label">“My first week”</span>
-      </button>
-      <button class="ugc__card" type="button" aria-label="Play customer video 3">
-        <img src="img/ugc3.webp" width="720" height="1273" alt="" loading="lazy">
-        <span class="ugc__play" aria-hidden="true"></span>
-        <span class="ugc__label">“Would I recommend it?”</span>
-      </button>
+      <button class="ugc__card" type="button" aria-label="Play customer video: why I switched"><img src="img/ugc1.webp" width="720" height="1273" alt="" loading="lazy"><span class="ugc__play" aria-hidden="true"></span><span class="ugc__label">“Why I switched”</span></button>
+      <button class="ugc__card" type="button" aria-label="Play customer video: my first week"><img src="img/ugc2.webp" width="720" height="1273" alt="" loading="lazy"><span class="ugc__play" aria-hidden="true"></span><span class="ugc__label">“My first week”</span></button>
+      <button class="ugc__card" type="button" aria-label="Play customer video: would I recommend it"><img src="img/ugc3.webp" width="720" height="1273" alt="" loading="lazy"><span class="ugc__play" aria-hidden="true"></span><span class="ugc__label">“Would I recommend it?”</span></button>
+      <button class="ugc__card" type="button" aria-label="Play customer video: the first night"><img src="img/ugc4.webp" width="720" height="1273" alt="" loading="lazy"><span class="ugc__play" aria-hidden="true"></span><span class="ugc__label">“The first night”</span></button>
     </div>
   </div>
 </section>
@@ -324,7 +382,7 @@
 <!-- 10 · FOUNDER STORY -->
 <section class="sec sec--surface" id="story">
   <div class="wrap split">
-    <div class="split__media split__media--tall">
+    <div class="split__media">
       <img src="img/lab.webp" width="1200" height="1500" alt="Gloved hands filling crescent-moon gummy molds in a development kitchen" loading="lazy">
     </div>
     <div class="split__copy" data-sleepy>
@@ -361,10 +419,10 @@
       </aside>
       <!-- Connect to the verified review platform. Cards below are layout slots. -->
       <div class="rv__list">
-        <article class="review" data-tag="asleep" data-sleepy><p class="review__meta"><span class="stars" aria-hidden="true">★★★★★</span> <span class="review__tag">Falling asleep</span></p><h3>[Review title]</h3><p>[Verified review about how quickly they fell asleep.]</p><p class="review__by"><span class="ph">[Name]</span> · Verified buyer</p></article>
-        <article class="review" data-tag="relax" data-sleepy><p class="review__meta"><span class="stars" aria-hidden="true">★★★★★</span> <span class="review__tag">Physical relaxation</span></p><h3>[Review title]</h3><p>[Verified review about their body feeling less restless at night.]</p><p class="review__by"><span class="ph">[Name]</span> · Verified buyer</p></article>
-        <article class="review" data-tag="taste" data-sleepy><p class="review__meta"><span class="stars" aria-hidden="true">★★★★★</span> <span class="review__tag">Taste</span></p><h3>[Review title]</h3><p>[Verified review about flavor and texture.]</p><p class="review__by"><span class="ph">[Name]</span> · Verified buyer</p></article>
-        <article class="review" data-tag="overall" data-sleepy><p class="review__meta"><span class="stars" aria-hidden="true">★★★★★</span> <span class="review__tag">Overall experience</span></p><h3>[Review title]</h3><p>[Verified review about their overall experience compared with previous products.]</p><p class="review__by"><span class="ph">[Name]</span> · Verified buyer</p></article>
+        <article class="review" data-tag="asleep" data-sleepy><p class="review__meta"><span class="stars" aria-hidden="true">★★★★★</span> <span class="tag">Falling asleep</span></p><h3>[Review title]</h3><p>[Verified review about how quickly they fell asleep.]</p><p class="review__by"><span class="ph">[Name]</span> · Verified buyer</p></article>
+        <article class="review" data-tag="relax" data-sleepy><p class="review__meta"><span class="stars" aria-hidden="true">★★★★★</span> <span class="tag">Physical relaxation</span></p><h3>[Review title]</h3><p>[Verified review about their body feeling less restless at night.]</p><p class="review__by"><span class="ph">[Name]</span> · Verified buyer</p></article>
+        <article class="review" data-tag="taste" data-sleepy><p class="review__meta"><span class="stars" aria-hidden="true">★★★★★</span> <span class="tag">Taste</span></p><h3>[Review title]</h3><p>[Verified review about flavor and texture.]</p><p class="review__by"><span class="ph">[Name]</span> · Verified buyer</p></article>
+        <article class="review" data-tag="overall" data-sleepy><p class="review__meta"><span class="stars" aria-hidden="true">★★★★★</span> <span class="tag">Overall experience</span></p><h3>[Review title]</h3><p>[Verified review about their overall experience compared with previous products.]</p><p class="review__by"><span class="ph">[Name]</span> · Verified buyer</p></article>
       </div>
     </div>
   </div>
@@ -404,34 +462,26 @@
       <p>Try our sleep gummies with our <span class="ph">[X]</span>-day money-back guarantee. If they're not right for you, request a refund in accordance with our guarantee policy.</p>
       <a class="btn" href="#buy">Try It Risk-Free</a>
     </div>
-    <div class="split__media split__media--tall">
+    <div class="split__media">
       <img src="img/pillow.webp" width="1200" height="1500" alt="GummyZZZ bottle resting on a cream pillow beside a navy eye mask in morning light" loading="lazy">
     </div>
   </div>
 </section>
 
 <!-- 14 · FINAL CTA -->
-<section class="final" id="buy">
+<section class="final" id="final">
   <img class="final__bg" src="img/nightstand.webp" width="1920" height="1086" alt="" loading="lazy">
-  <div class="wrap final__grid">
-    <div class="final__copy" data-sleepy>
-      <h2>How many more nights are you willing to spend staring at the ceiling?</h2>
-      <p>Another night of tossing and turning.<br>Another morning wishing you'd slept earlier.<br>Another day feeling exhausted and counting down the hours until bedtime.</p>
-      <p class="strong">It's time to try a different approach.</p>
-      <p>Over five years in development. Two targeted approaches to sleep. All in one gummy.</p>
-    </div>
-    <form class="buy" aria-label="Choose your GummyZZZ bundle" onsubmit="return false">
-      <p class="buy__title">Choose your supply</p>
-      <label class="opt"><input type="radio" name="bundle" value="1"><span class="opt__body"><b>1 bottle</b><small>[X] gummies · [X] nights</small></span><span class="opt__price ph">[Price]</span></label>
-      <label class="opt opt--best"><input type="radio" name="bundle" value="3" checked><span class="opt__body"><b>3 bottles</b><small class="ph">[Bundle savings]</small></span><span class="opt__price ph">[Price]</span><span class="opt__flag">Most popular</span></label>
-      <label class="opt"><input type="radio" name="bundle" value="sub"><span class="opt__body"><b>Subscribe &amp; save</b><small class="ph">[Subscription terms]</small></span><span class="opt__price ph">[Price]</span></label>
-      <button class="btn btn--lg btn--full" type="submit">Get My Sleep Gummies</button>
-      <ul class="trust trust--small">
-        <li><span class="ph">[Bundle savings]</span></li>
-        <li><span class="ph">[Free delivery]</span></li>
-        <li><span class="ph">[Money-back guarantee]</span></li>
-      </ul>
-    </form>
+  <div class="wrap final__inner" data-sleepy>
+    <h2>How many more nights are you willing to spend staring at the ceiling?</h2>
+    <p>Another night of tossing and turning. Another morning wishing you'd slept earlier. Another day feeling exhausted and counting down the hours until bedtime.</p>
+    <p class="strong">It's time to try a different approach.</p>
+    <p>Over five years in development. Two targeted approaches to sleep. All in one gummy.</p>
+    <a class="btn btn--lg" href="#buy">Get My Sleep Gummies</a>
+    <ul class="trust trust--light">
+      <li><span class="ph">[Bundle savings]</span></li>
+      <li><span class="ph">[Free delivery]</span></li>
+      <li><span class="ph">[Money-back guarantee]</span></li>
+    </ul>
   </div>
 </section>
 
@@ -441,7 +491,7 @@
   <div class="wrap foot__grid">
     <div>
       <a class="logo logo--light" href="#top" aria-label="GummyZZZ home">gummy<span class="logo__z" aria-hidden="true"><i>z</i><i>z</i><i>z</i></span></a>
-      <p class="foot__tag" data-sleepy>Dual-action sleep gummies. Melatonin plus a dedicated muscle relaxant.</p>
+      <p class="foot__tag">Dual-action sleep gummies. Melatonin plus a dedicated muscle relaxant.</p>
     </div>
     <nav aria-label="Footer">
       <a href="#how">How it works</a>
@@ -449,6 +499,7 @@
       <a href="#reviews">Reviews</a>
       <a href="#faq">FAQ</a>
       <a href="#guarantee">Guarantee</a>
+      <button class="link link--light" type="button" id="letters-toggle" aria-pressed="false">Pause the sleepy letters</button>
     </nav>
   </div>
   <div class="wrap foot__legal">
@@ -457,7 +508,50 @@
   </div>
 </footer>
 
-<button class="wake" type="button" aria-pressed="false" title="Wake every letter up">☀ Wake the letters</button>
+<!-- sticky add-to-cart -->
+<div class="sticky" aria-hidden="true">
+  <div class="wrap sticky__inner">
+    <img src="img/pack.webp" width="48" height="60" alt="">
+    <div class="sticky__txt"><b>GummyZZZ Sleep Gummies</b><span class="ph">[Price]</span></div>
+    <a class="btn btn--sm" href="#buy" tabindex="-1">I Want To Sleep</a>
+  </div>
+</div>
+
+<!-- ZZZ MODE -->
+<div class="zzz" id="zzz" hidden role="dialog" aria-modal="true" aria-labelledby="zzz-title">
+  <div class="zzz__night"></div>
+  <div class="zzz__strap" aria-hidden="true"></div>
+  <svg class="zzz__mask" viewBox="0 0 1000 380" aria-hidden="true">
+    <defs>
+      <linearGradient id="satin" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#F7C7B4"/>
+        <stop offset=".45" stop-color="#EFA48B"/>
+        <stop offset=".7" stop-color="#F4B7A1"/>
+        <stop offset="1" stop-color="#D9876F"/>
+      </linearGradient>
+      <linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#fff" stop-opacity=".55"/>
+        <stop offset=".5" stop-color="#fff" stop-opacity="0"/>
+      </linearGradient>
+    </defs>
+    <path d="M70 175C70 70 230 38 500 78C770 38 930 70 930 175C930 300 795 348 640 330C580 322 548 286 500 286C452 286 420 322 360 330C205 348 70 300 70 175Z" fill="url(#satin)"/>
+    <path d="M110 160C130 92 260 70 500 104C740 70 870 92 890 160" fill="none" stroke="url(#sheen)" stroke-width="40" stroke-linecap="round" opacity=".7"/>
+    <path d="M92 177C92 86 240 60 500 98C760 60 908 86 908 177C908 284 790 324 642 309C586 302 552 266 500 266C448 266 414 302 358 309C210 324 92 284 92 177Z" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="3" stroke-dasharray="10 9"/>
+    <g fill="none" stroke="#151A3B" stroke-width="9" stroke-linecap="round">
+      <path d="M215 185Q295 240 375 185"/>
+      <path d="M625 185Q705 240 785 185"/>
+      <path d="M235 205l-14 20M265 218l-8 22M295 222v23M325 218l8 22M355 205l14 20" stroke-width="6"/>
+      <path d="M645 205l-14 20M675 218l-8 22M705 222v23M735 218l8 22M765 205l14 20" stroke-width="6"/>
+    </g>
+    <text x="830" y="120" fill="#151A3B" opacity=".75" font-family="Nunito, sans-serif" font-weight="900" font-size="34">z<tspan dx="2" dy="-14" font-size="26">z</tspan><tspan dx="2" dy="-12" font-size="19">z</tspan></text>
+  </svg>
+  <div class="zzz__msg">
+    <p id="zzz-title">Shhh. The whole page is asleep.</p>
+    <button class="btn" type="button" data-wake>Wake it up</button>
+    <small>or press any key</small>
+  </div>
+  <div class="zzz__zs" aria-hidden="true"></div>
+</div>
 
 <script src="js/sleepy.js" defer></script>
 </body>
